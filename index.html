@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniFinder | Search</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-wrapper">
+        <header>
+            <h1>Uni<span>Finder</span></h1>
+            <p>Dunyo bo'ylab oliygohlarni oson toping</p>
+        </header>
+        
+        <div class="search-container">
+            <div class="input-group">
+                <input type="text" id="countryInput" placeholder="Masalan: Turkey, USA, Germany..." autocomplete="off">
+                <button id="searchBtn">Qidirish</button>
+            </div>
+        </div>
+
+        <div id="status">
+            <div id="loading" class="hidden">
+                <div class="spinner"></div>
+                <span>Ma'lumotlar yuklanmoqda...</span>
+            </div>
+            <div id="error" class="error-msg"></div>
+        </div>
+
+        <div id="universityList" class="uni-grid">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
