@@ -26,7 +26,7 @@ async function getUniversities(country) {
         renderCards(data);
     } catch (err) {
         loading.classList.add('hidden');
-        errorMsg.innerText = "Aloqa uzildi. Internetni tekshiring!";
+        errorMsg.innerText = "Xatolik yuz berdi. Iltimos, qayta urinib ko'ring.";
     }
 }
 
